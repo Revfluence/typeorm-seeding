@@ -11,7 +11,7 @@ describe('getNameOfClass', () => {
   })
   test('Passing undefinde as a enity-class should throw an error', () => {
     try {
-      getNameOfEntity(undefined)
+      getNameOfEntity(undefined as any)
     } catch (error) {
       expect(error.message).toBe('Enity is not defined')
     }
