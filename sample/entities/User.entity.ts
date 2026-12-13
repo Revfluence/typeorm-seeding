@@ -13,8 +13,8 @@ export class User {
   @Column()
   lastName: string
 
-  @Column({ nullable: true })
-  middleName: string
+  @Column({ type: 'varchar', nullable: true })
+  middleName: string | null
 
   @Column()
   email: string

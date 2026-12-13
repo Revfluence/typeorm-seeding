@@ -34,7 +34,7 @@ describe('Sample Integration Test', () => {
 
     const createdUser = await factory(User)().create()
     const user = await dataSource.getRepository(User).findOne({ where: { id: createdUser.id } })
-    expect(createdUser.firstName).toBe(user.firstName)
+    expect(createdUser.firstName).toBe(user?.firstName)
   })
 
   test('Should be able to load a datasource.ts file', async () => {
