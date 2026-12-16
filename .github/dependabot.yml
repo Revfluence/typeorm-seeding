@@ -7,6 +7,10 @@ updates:
     directories: ["/"]
     schedule:
       interval: "weekly"
+    # Wait until a release is two weeks old, so a compromised one has time to be caught.
+    # Security updates ignore this and still arrive at once.
+    cooldown:
+      default-days: 14
     open-pull-requests-limit: 5
     groups:
       npm-security:
@@ -20,6 +24,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    cooldown:
+      default-days: 14
     groups:
       github-actions:
         patterns: ["*"]
